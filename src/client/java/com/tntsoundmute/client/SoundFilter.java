@@ -20,17 +20,16 @@ public final class SoundFilter {
 			return false;
 		}
 		String path = id.getPath();
-		TntSoundMuteConfig cfg = TntSoundMuteConfig.get();
 
 		if (TNT_PRIME_SOUND_PATH.equals(path)) {
-			return cfg.muteTntPrimeSound;
+			return TntSoundMuteConfigs.MUTE_TNT_PRIME_SOUND.getBooleanValue();
 		}
 
 		if (EXPLOSION_SOUND_PATH.equals(path)) {
-			if (cfg.muteAllExplosionSounds) {
+			if (TntSoundMuteConfigs.MUTE_ALL_EXPLOSION_SOUNDS.getBooleanValue()) {
 				return true;
 			}
-			if (!cfg.muteTntExplosionSound) {
+			if (!TntSoundMuteConfigs.MUTE_TNT_EXPLOSION_SOUND.getBooleanValue()) {
 				return false;
 			}
 			return TntDetector.isTntExplosion(sound.getX(), sound.getY(), sound.getZ());

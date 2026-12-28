@@ -6,6 +6,17 @@ base {
 	archivesName = "tnt-sound-mute"
 }
 
+repositories {
+	// MaLiLib（masa / Sakura-Ryoko 的配置界面与快捷键库）
+	maven {
+		name = 'Modrinth'
+		url = 'https://api.modrinth.com/maven'
+		content {
+			includeGroup 'maven.modrinth'
+		}
+	}
+}
+
 loom {
 	splitEnvironmentSourceSets()
 
@@ -20,8 +31,9 @@ loom {
 dependencies {
 	// Minecraft 26.2（已去混淆，无需 mappings）
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
-	// 仅依赖 Fabric Loader，不需要 Fabric API
+	// 仅依赖 Fabric Loader + MaLiLib（MaLiLib 自带所需的 Fabric API 模块）
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "maven.modrinth:malilib:${project.malilib_version}"
 }
 
 processResources {
