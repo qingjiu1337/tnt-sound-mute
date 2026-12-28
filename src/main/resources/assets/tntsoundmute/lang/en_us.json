@@ -1,0 +1,43 @@
+{
+  "tntsoundmute.screen.title": "TNT Sound Mute Config",
+  "tntsoundmute.tab.all": "All",
+  "tntsoundmute.tab.explosion": "Explosions",
+  "tntsoundmute.tab.prime": "Fuse",
+  "tntsoundmute.tab.general": "General",
+  "tntsoundmute.tab.info": "Info",
+
+  "tntsoundmute.option.muteTntExplosionSound.name": "Mute TNT Explosion Sound",
+  "tntsoundmute.option.muteTntExplosionSound.desc": "Mutes the boom when TNT or TNT minecarts explode. Creepers, beds, respawn anchors, end crystals and withers are not affected.",
+  "tntsoundmute.option.muteAllExplosionSounds.name": "Mute All Explosion Sounds",
+  "tntsoundmute.option.muteAllExplosionSounds.desc": "Mutes every explosion sound, including creepers, beds, respawn anchors, end crystals and withers.",
+  "tntsoundmute.option.muteTntPrimeSound.name": "Mute TNT Fuse Sound",
+  "tntsoundmute.option.muteTntPrimeSound.desc": "Also mutes the hiss when TNT is ignited (flint and steel, redstone, etc.).",
+  "tntsoundmute.option.showToggleHints.name": "Show Toggle Hints",
+  "tntsoundmute.option.showToggleHints.desc": "Shows an ON / OFF text hint above the hotbar when an option is toggled by hotkey or in this screen.",
+
+  "tntsoundmute.value.on": "Yes",
+  "tntsoundmute.value.off": "No",
+  "tntsoundmute.state.on": "ON",
+  "tntsoundmute.state.off": "OFF",
+
+  "tntsoundmute.button.reset": "Reset",
+  "tntsoundmute.button.resetAll": "Reset All",
+  "tntsoundmute.button.done": "Done",
+  "tntsoundmute.tooltip.reset": "Reset to default: %s",
+  "tntsoundmute.tooltip.resetAll": "Reset all options to their default values",
+  "tntsoundmute.tooltip.keybind": "Click, then press the key to bind. ESC clears the binding (X and N are reserved for X + N).",
+
+  "tntsoundmute.keybind.none": "None",
+  "tntsoundmute.keybind.listening": "Press a key",
+  "tntsoundmute.keybind.waiting": "Waiting for a key... (ESC to cancel)",
+  "tntsoundmute.keybind.reserved": "X and N are reserved for X + N, press another key",
+
+  "tntsoundmute.hint.toggled": "%s: %s",
+  "tntsoundmute.hint.resetAll": "TNT Sound Mute  All options reset to defaults",
+
+  "tntsoundmute.info.open": "Open / close this screen: hold X and press N (or tap X, then press N). ESC also closes it.",
+  "tntsoundmute.info.keybind": "Hotkeys: click the \"None\" button in a row, then press the key you want (ESC clears it; X and N are reserved). Press the bound key in game to toggle the option and show the ON / OFF hint above the hotbar.",
+  "tntsoundmute.info.config": "Config file: .minecraft/config/tntsoundmute.json (changes made here are saved immediately).",
+  "tntsoundmute.info.option": "%s (%s): %s",
+  "tntsoundmute.info.footer": "Only sound is muted; explosion damage, block damage, particles and knockback stay unchanged. Client-side only, nothing needed on the server."
+}

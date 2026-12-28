@@ -1,0 +1,43 @@
+{
+  "tntsoundmute.screen.title": "TNT Sound Mute 配置界面",
+  "tntsoundmute.tab.all": "全部",
+  "tntsoundmute.tab.explosion": "爆炸声",
+  "tntsoundmute.tab.prime": "引信声",
+  "tntsoundmute.tab.general": "通用",
+  "tntsoundmute.tab.info": "说明",
+
+  "tntsoundmute.option.muteTntExplosionSound.name": "屏蔽 TNT 爆炸声",
+  "tntsoundmute.option.muteTntExplosionSound.desc": "屏蔽 TNT / TNT 矿车爆炸时的爆炸声；苦力怕、床、重生锚、末影水晶、凋灵等其他爆炸不受影响。",
+  "tntsoundmute.option.muteAllExplosionSounds.name": "屏蔽所有爆炸声",
+  "tntsoundmute.option.muteAllExplosionSounds.desc": "屏蔽所有爆炸声，包括苦力怕、床、重生锚、末影水晶、凋灵等；开启后不再区分爆炸来源。",
+  "tntsoundmute.option.muteTntPrimeSound.name": "屏蔽 TNT 引信声",
+  "tntsoundmute.option.muteTntPrimeSound.desc": "同时屏蔽 TNT 被点燃时的“嘶嘶”声（打火石、红石等点燃方式）。",
+  "tntsoundmute.option.showToggleHints.name": "显示开关提示",
+  "tntsoundmute.option.showToggleHints.desc": "通过快捷键或界面切换选项时，在物品栏上方显示“开启 / 关闭”的文字提示。",
+
+  "tntsoundmute.value.on": "是",
+  "tntsoundmute.value.off": "否",
+  "tntsoundmute.state.on": "开启",
+  "tntsoundmute.state.off": "关闭",
+
+  "tntsoundmute.button.reset": "重置",
+  "tntsoundmute.button.resetAll": "全部重置",
+  "tntsoundmute.button.done": "完成",
+  "tntsoundmute.tooltip.reset": "恢复为默认值：%s",
+  "tntsoundmute.tooltip.resetAll": "把所有选项恢复为默认值",
+  "tntsoundmute.tooltip.keybind": "点击后按下要绑定的按键；按 ESC 取消绑定（X、N 保留给组合键 X + N）",
+
+  "tntsoundmute.keybind.none": "无",
+  "tntsoundmute.keybind.listening": "按任意键…",
+  "tntsoundmute.keybind.waiting": "正在等待按键…（按 ESC 取消绑定）",
+  "tntsoundmute.keybind.reserved": "X、N 保留给组合键 X + N，请换一个按键",
+
+  "tntsoundmute.hint.toggled": "%s：%s",
+  "tntsoundmute.hint.resetAll": "TNT Sound Mute  已全部恢复默认值",
+
+  "tntsoundmute.info.open": "打开 / 关闭本界面：按住 X 再按 N（也可以先点一下 X，再按 N），ESC 也可关闭。",
+  "tntsoundmute.info.keybind": "快捷键：点击选项行中间的“无”按钮，再按下要绑定的按键（ESC 取消绑定；X、N 保留给组合键）。游戏中按下该键即可切换选项，并在物品栏上方显示开关提示。",
+  "tntsoundmute.info.config": "配置文件：.minecraft/config/tntsoundmute.json（在本界面中修改会立即保存）",
+  "tntsoundmute.info.option": "%s（%s）：%s",
+  "tntsoundmute.info.footer": "只拦截声音，不改变爆炸伤害、方块破坏、粒子和击退；纯客户端模组，服务器无需安装。"
+}

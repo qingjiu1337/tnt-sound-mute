@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "tntsoundmute",
+	"version": "${version}",
+	"name": "TNT Sound Mute",
+	"description": "Client-side mod that mutes TNT explosion sounds. Tweakeroo-style config screen (X + N), per-option hotkeys, English / Chinese UI.",
+	"authors": [
+		"qingjiu1337"
+	],
+	"contact": {
+		"sources": "https://github.com/qingjiu1337/tnt-sound-mute",
+		"issues": "https://github.com/qingjiu1337/tnt-sound-mute/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/tntsoundmute/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.tntsoundmute.client.TntSoundMuteClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "tntsoundmute.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25"
+	}
+}
