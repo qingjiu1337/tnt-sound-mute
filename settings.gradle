@@ -8,4 +8,11 @@ pluginManagement {
 	}
 }
 
-rootProject.name = 'tntsoundmute'
+rootProject.name = 'tnt-sound-mute'
+
+include 'mc1_21_1', 'mc1_21_6', 'mc1_21_9', 'mc1_21_11', 'mc26_4_1'
+project(':mc1_21_1').projectDir = file('versions/1.21.1')
+project(':mc1_21_6').projectDir = file('versions/1.21.6')
+project(':mc1_21_9').projectDir = file('versions/1.21.9')
+project(':mc1_21_11').projectDir = file('versions/1.21.11')
+project(':mc26_4_1').projectDir = file('versions/26.4.1')

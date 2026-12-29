@@ -1,0 +1,84 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+base {
+	archivesName = "tnt-sound-mute-${mc_suffix}"
+}
+
+repositories {
+	maven {
+		name = 'Modrinth'
+		url = 'https://api.modrinth.com/maven'
+		content {
+			includeGroup 'maven.modrinth'
+		}
+	}
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"tntsoundmute" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+sourceSets {
+	main {
+		resources.srcDirs = ["${rootDir}/shared/main/resources", "src/main/resources"]
+	}
+	client {
+		java.srcDirs = ["${rootDir}/shared/client/java", "${rootDir}/overlays/${overlay}/client/java", "src/client/java"]
+		resources.srcDirs = ["${rootDir}/shared/client/resources", "src/client/resources"]
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+	modImplementation "maven.modrinth:malilib:${malilib_version}"
+	// 开发环境需要 Fabric API 提供 MaLiLib 依赖的网络/资源加载模块（正式运行时由 MaLiLib 内置的 jar-in-jar 提供）
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+}
+
+def modVersion = project.version.toString()
+def mcRange = project.minecraft_range.toString()
+def malilibRange = project.malilib_range.toString()
+def javaRange = project.java_range.toString()
+
+processResources {
+	inputs.property "version", modVersion
+	inputs.property "minecraft_range", mcRange
+	inputs.property "malilib_range", malilibRange
+	inputs.property "java_range", javaRange
+
+	filesMatching("fabric.mod.json") {
+		expand "version": modVersion,
+				"minecraft_range": mcRange,
+				"malilib_range": malilibRange,
+				"java_range": javaRange
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = project.java_version as int
+	it.options.encoding = "UTF-8"
+}
+
+java {
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.toVersion(project.java_version)
+	targetCompatibility = JavaVersion.toVersion(project.java_version)
+}
+
+jar {
+	from("${rootDir}/LICENSE") {
+		rename { "${it}_tnt-sound-mute" }
+	}
+}

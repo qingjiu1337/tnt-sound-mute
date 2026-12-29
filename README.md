@@ -1,36 +1,66 @@
-# TNT Sound Mute · TNT 爆炸静音
+# TNT Sound Mute · 客户端声音屏蔽模组
 
-Minecraft Java 26.2 · Fabric · 客户端模组 / Client-side mod
+Minecraft Java Edition · Fabric · 纯客户端 / Client-side mod
 
 [中文](#中文) | [English](#english)
 
 ## 中文
 
-装了这个模组，TNT 爆炸就没声音了，其他一切照旧。
+一开始只是为了屏蔽 TNT 爆炸声，现在已经是一个通用的客户端声音屏蔽模组：爆炸声按来源拆开，机器和方块声音也能单独开关。只拦截本地播放的声音，不改服务端数据，也不影响其他玩家；服务器不用装。
 
-- 默认只静音 **TNT / TNT 矿车** 的爆炸声，苦力怕、床、重生锚、末影水晶、凋灵等不受影响
-- 爆炸声按来源拆成单独开关：TNT、苦力怕、床、重生锚、末影水晶、凋灵、其他，可以各自单独开关；另有“屏蔽所有爆炸声”总开关
-- 还可以单独屏蔽：TNT 引信声、音符盒、活塞、投掷器、发射器、合成器、矿车行驶 / 乘坐声
-- 配置项直接并入 **MaLiLib 的配置界面**：和 Tweakeroo、Litematica、MiniHUD 等模组在同一个界面、同一个模组下拉列表里，每行都有 `是/否`、`快捷键`、`重置`
-- 打开方式：游戏里按 **X + C** 直接打开本模组配置页（可在界面里改键）；按 MaLiLib 默认的 **A + C** 打开共用配置界面后，右上角下拉列表选 **TNT Sound Mute** 也可以
-- 每个选项都能绑快捷键；“显示开关提示”默认打开，用快捷键切换时物品栏上方会显示 `已切换 xxx 为 开启/关闭`
-- 界面文字跟着游戏语言走（中文 / 英文）
-- 只改本地声音，不改爆炸本身；纯客户端，服务器不用装
+### 能屏蔽什么
+
+- **爆炸声（按来源拆分）**：TNT / TNT 矿车、苦力怕、床、重生锚、末影水晶、凋灵（生成与凋灵头颅）、其他爆炸（恶魂火球、命令或模组自定义爆炸），外加“屏蔽所有爆炸声”总开关
+- **TNT 引信声**（点燃时的“嘶嘶”声）
+- **音符盒**（含生物头颅模仿声）
+- **活塞**（伸出 / 收回）
+- **投掷器 / 发射器 / 合成器**（三个独立开关；投掷器和发射器共用音效，按声音所在方块区分）
+- **矿车**（行驶 / 乘坐声；TNT 矿车爆炸归“屏蔽 TNT 爆炸声”管）
+
+默认只开启“屏蔽 TNT 爆炸声”和“显示开关提示”，其他都默认关闭，按需打开。
+
+### 界面与快捷键
+
+- 游戏里按 **X + C** 直接打开本模组配置页（可在界面里改键）
+- 也可以按 MaLiLib 默认的 **A + C** 打开共用配置界面，再在右上角下拉列表里选 **TNT Sound Mute**
+- 每个选项都能单独绑定快捷键；开启“显示开关提示”时，用快捷键切换会在物品栏上方提示
+- 界面和提示跟随游戏语言（中文 / 英文）
+
+### 支持版本
+
+> 只列出有对应 MaLiLib 版本的 Minecraft 版本；1.21.1–1.21.11 与 26.1–26.4.1 每个正式版都有 MaLiLib，所以全部支持。
+
+| Minecraft 版本 | 使用哪个 jar | MaLiLib 要求 | Java |
+| --- | --- | --- | --- |
+| 1.21.1 – 1.21.5 | `tnt-sound-mute-1.7.0-mc1.21.1-1.21.5.jar` | 0.21.0+ | 21 |
+| 1.21.6 – 1.21.8 | `tnt-sound-mute-1.7.0-mc1.21.6-1.21.8.jar` | 0.25.0+ | 21 |
+| 1.21.9 – 1.21.10 | `tnt-sound-mute-1.7.0-mc1.21.9-1.21.10.jar` | 0.26.0+ | 21 |
+| 1.21.11 | `tnt-sound-mute-1.7.0-mc1.21.11.jar` | 0.27.0+ | 21 |
+| 26.1 – 26.4.1 | `tnt-sound-mute-1.7.0-mc26.1-26.4.1.jar` | 0.28.0+ | 25 |
+
+- 1.21.x 需要 Fabric Loader 0.16.0+；26.x 需要 Fabric Loader 0.20.1+
+- 不需要单独安装 Fabric API（MaLiLib 已内置所需模块）
+- 1.21.x 与 26.x 的 jar 不能混用；请按上面的版本区间下载
+- 每个 Minecraft 正式版都用对应版本的 MaLiLib 实测过（1.21.1–1.21.11、26.1–26.4.1）
 
 ### 安装
 
-1. Minecraft Java 26.2 + Fabric Loader 0.20.1 或更新 + Java 25
-2. 需要 **MaLiLib 0.29.0 或更新**（和 Tweakeroo 用的是同一个库，装过 Tweakeroo 的话通常已经有了）
-3. 把 `tnt-sound-mute-1.6.0.jar` 放进 `.minecraft/mods/`
+1. 安装对应版本的 Fabric Loader 和 Java（见上表）
+2. 安装对应版本的 **MaLiLib**（和 Tweakeroo / Litematica 用的是同一个库）
+3. 把对应区间的 `tnt-sound-mute-1.7.0-*.jar` 放进 `.minecraft/mods/`
 
 ### 配置
 
-- 配置文件：`.minecraft/config/tntsoundmute.json`（MaLiLib 格式，1.2.x 旧配置里的布尔开关会自动迁移）
-- 默认只开启 `屏蔽 TNT 爆炸声` 和 `显示开关提示`，其他分类默认关闭，按需在界面里打开
+- 配置文件：`.minecraft/config/tntsoundmute.json`（MaLiLib 格式）
+- 1.2.x 的旧布尔开关、1.5.0 的旧“屏蔽红石机器声音”开关会自动迁移
 
 ### 从源码构建
 
-需要 JDK 25，运行 `gradlew build`（Windows）或 `./gradlew build`，产物在 `build/libs/`。
+仓库用多版本 Gradle 子项目（`versions/1.21.1`、`1.21.6`、`1.21.9`、`1.21.11`、`26.4.1`），共享代码在 `shared/`，版本差异在 `overlays/`。
+
+- 需要 JDK 25 运行 Gradle（Loom 1.20.2 要求）；1.21.x 编译目标为 Java 21
+- 运行 `./gradlew build`（Windows 用 `gradlew.bat build`）
+- 产物在 `versions/<版本>/build/libs/`
 
 ### 版权
 
@@ -38,31 +68,61 @@ Minecraft Java 26.2 · Fabric · 客户端模组 / Client-side mod
 
 ## English
 
-Mutes TNT explosion sounds, nothing else changes.
+Started as a TNT explosion mute, now a general client-side sound control mod: explosion sounds are split by source, and machine / block sounds have their own toggles. It only filters sounds played on your client; nothing is changed on the server and other players are unaffected. No server install needed.
 
-- By default only **TNT / TNT minecart** explosions are muted; creepers, beds, respawn anchors, end crystals and withers keep their sound
-- Explosion sounds are split into separate toggles: TNT, creeper, bed, respawn anchor, end crystal, wither and other, plus a master "Mute All Explosion Sounds" switch
-- Extra toggles: TNT fuse hiss, note blocks, pistons, droppers, dispensers, crafters, minecart rolling / riding sounds
-- Options are registered into **MaLiLib's config screen**: the same screen and mod dropdown as Tweakeroo, Litematica, MiniHUD, etc., with a `Yes / No` toggle, a hotkey button and `Reset` on every row
-- To open: press **X + C** in game to jump straight to the TNT Sound Mute page (rebindable in the screen); MaLiLib's default **A + C** opens the shared screen too, then pick **TNT Sound Mute** from the dropdown at the top right
-- Every option can be bound to a hotkey; "Show Toggle Hints" is on by default and shows a `toggled ... to ON / OFF` message above the hotbar when a hotkey is used
+### What it can mute
+
+- **Explosions (split by source)**: TNT / TNT minecart, creeper, bed, respawn anchor, end crystal, wither (spawn and wither skulls), other explosions (ghast fireballs, command / modded explosions), plus a master "Mute All Explosion Sounds" switch
+- **TNT fuse hiss**
+- **Note blocks** (including mob head imitate sounds)
+- **Pistons** (extend / retract)
+- **Droppers / dispensers / crafters** (three separate toggles; droppers and dispensers share sound IDs, so the block at the sound position is checked)
+- **Minecarts** (rolling / riding; TNT minecart explosions are covered by Mute TNT Explosion Sound)
+
+By default only **Mute TNT Explosion Sound** and **Show Toggle Hints** are on; everything else is off until you enable it.
+
+### UI and hotkeys
+
+- Press **X + C** in game to open this mod's config page directly (rebindable in the screen)
+- Or press MaLiLib's default **A + C** to open the shared config screen, then pick **TNT Sound Mute** from the dropdown
+- Every option can have its own hotkey; with "Show Toggle Hints" on, toggling shows a message above the hotbar
 - UI follows your game language (English / Chinese)
-- Client-side only: no server install needed
+
+### Supported versions
+
+> Only Minecraft versions with a matching MaLiLib build are listed. Every release from 1.21.1 to 1.21.11 and from 26.1 to 26.4.1 has MaLiLib, so all of them are supported.
+
+| Minecraft | Jar to use | MaLiLib | Java |
+| --- | --- | --- | --- |
+| 1.21.1 – 1.21.5 | `tnt-sound-mute-1.7.0-mc1.21.1-1.21.5.jar` | 0.21.0+ | 21 |
+| 1.21.6 – 1.21.8 | `tnt-sound-mute-1.7.0-mc1.21.6-1.21.8.jar` | 0.25.0+ | 21 |
+| 1.21.9 – 1.21.10 | `tnt-sound-mute-1.7.0-mc1.21.9-1.21.10.jar` | 0.26.0+ | 21 |
+| 1.21.11 | `tnt-sound-mute-1.7.0-mc1.21.11.jar` | 0.27.0+ | 21 |
+| 26.1 – 26.4.1 | `tnt-sound-mute-1.7.0-mc26.1-26.4.1.jar` | 0.28.0+ | 25 |
+
+- Fabric Loader 0.16.0+ for 1.21.x, 0.20.1+ for 26.x
+- Fabric API is not required separately (MaLiLib bundles the modules it needs)
+- Do not mix 1.21.x and 26.x jars; pick the jar matching your version range
+- Every release listed above was tested with its matching MaLiLib build (1.21.1–1.21.11, 26.1–26.4.1)
 
 ### Install
 
-1. Minecraft Java 26.2 + Fabric Loader 0.20.1+ + Java 25
-2. Requires **MaLiLib 0.29.0+** (same library Tweakeroo uses)
-3. Drop `tnt-sound-mute-1.6.0.jar` into `.minecraft/mods/`
+1. Install Fabric Loader and Java for your Minecraft version (see the table)
+2. Install **MaLiLib** for your Minecraft version (same library Tweakeroo / Litematica use)
+3. Drop the matching `tnt-sound-mute-1.7.0-*.jar` into `.minecraft/mods/`
 
 ### Config
 
-- Config file: `.minecraft/config/tntsoundmute.json` (MaLiLib format; boolean toggles from the 1.2.x file are migrated automatically)
-- By default only `Mute TNT Explosion Sound` and `Show Toggle Hints` are on; the other categories are off until you enable them
+- Config file: `.minecraft/config/tntsoundmute.json` (MaLiLib format)
+- Old boolean toggles from 1.2.x and the old single "redstone machine" toggle from 1.5.0 are migrated automatically
 
-### Build
+### Build from source
 
-JDK 25 required. Run `gradlew build` (Windows) or `./gradlew build`, output in `build/libs/`.
+The repo uses multi-version Gradle subprojects (`versions/1.21.1`, `1.21.6`, `1.21.9`, `1.21.11`, `26.4.1`), with shared code in `shared/` and version-specific files in `overlays/`.
+
+- JDK 25 is required to run Gradle (Loom 1.20.2); 1.21.x targets Java 21
+- Run `./gradlew build` (or `gradlew.bat build` on Windows)
+- Output jars are in `versions/<version>/build/libs/`
 
 ### License
 

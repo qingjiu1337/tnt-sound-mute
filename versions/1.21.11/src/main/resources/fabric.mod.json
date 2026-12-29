@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "tntsoundmute",
+	"version": "${version}",
+	"name": "TNT Sound Mute",
+	"description": "Client-side sound control mod: mute TNT and other explosion categories, note blocks, pistons, droppers, dispensers, crafters and minecarts separately. Options live in MaLiLib's shared config screen; press X + C to open this mod's page directly.",
+	"authors": [
+		"qingjiu1337"
+	],
+	"contact": {
+		"sources": "https://github.com/qingjiu1337/tnt-sound-mute",
+		"issues": "https://github.com/qingjiu1337/tnt-sound-mute/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/tntsoundmute/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.tntsoundmute.client.TntSoundMuteClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "tntsoundmute.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "${minecraft_range}",
+		"java": "${java_range}",
+		"malilib": "${malilib_range}"
+	}
+}

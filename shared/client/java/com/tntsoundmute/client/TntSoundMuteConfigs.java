@@ -2,17 +2,20 @@
 package com.tntsoundmute.client;
 
 import com.google.common.collect.ImmutableList;
+import com.google.gson.GsonBuilder;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
 import fi.dy.masa.malilib.config.ConfigUtils;
 import fi.dy.masa.malilib.config.IConfigBase;
 import fi.dy.masa.malilib.config.IConfigHandler;
 import fi.dy.masa.malilib.config.options.ConfigBooleanHotkeyed;
 import fi.dy.masa.malilib.config.options.ConfigHotkey;
 import fi.dy.masa.malilib.hotkeys.IHotkey;
-import fi.dy.masa.malilib.util.FileUtils;
-import fi.dy.masa.malilib.util.data.json.JsonUtils;
+import net.fabricmc.loader.api.FabricLoader;
 
+import java.io.Reader;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
@@ -99,11 +102,17 @@ public class TntSoundMuteConfigs implements IConfigHandler {
 			.build();
 
 	public static void loadFromFile() {
-		Path path = FileUtils.getConfigDirectory().resolve(CONFIG_FILE_NAME);
+		Path path = FabricLoader.getInstance().getConfigDir().resolve(CONFIG_FILE_NAME);
 		if (!Files.exists(path) || !Files.isReadable(path)) {
 			return;
 		}
-		JsonElement root = JsonUtils.parseJsonFile(path);
+		JsonElement root;
+		try (Reader reader = Files.newBufferedReader(path, StandardCharsets.UTF_8)) {
+			root = JsonParser.parseReader(reader);
+		} catch (Exception e) {
+			TntSoundMuteClient.LOGGER.warn("Failed to read config file {}", path, e);
+			return;
+		}
 		if (root == null || !root.isJsonObject()) {
 			return;
 		}
@@ -149,11 +158,15 @@ public class TntSoundMuteConfigs implements IConfigHandler {
 	}
 
 	public static void saveToFile() {
-		Path dir = FileUtils.getConfigDirectory();
-		if ((Files.exists(dir) && Files.isDirectory(dir)) || FileUtils.createDirectoriesIfMissing(dir)) {
+		Path dir = FabricLoader.getInstance().getConfigDir();
+		try {
+			Files.createDirectories(dir);
 			JsonObject obj = new JsonObject();
 			ConfigUtils.writeConfigBase(obj, OPTIONS_KEY, CONFIG_OPTIONS);
-			JsonUtils.writeJsonToFile(obj, dir.resolve(CONFIG_FILE_NAME));
+			String json = new GsonBuilder().setPrettyPrinting().create().toJson(obj);
+			Files.writeString(dir.resolve(CONFIG_FILE_NAME), json, StandardCharsets.UTF_8);
+		} catch (Exception e) {
+			TntSoundMuteClient.LOGGER.warn("Failed to save config file", e);
 		}
 	}
 

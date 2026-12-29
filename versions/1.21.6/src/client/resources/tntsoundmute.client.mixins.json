@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.tntsoundmute.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ClientLevelMixin",
+		"PrimedTntMixin",
+		"SoundEngineMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

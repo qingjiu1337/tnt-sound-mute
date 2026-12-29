@@ -1,0 +1,82 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+base {
+	archivesName = "tnt-sound-mute-${mc_suffix}"
+}
+
+repositories {
+	maven {
+		name = 'Modrinth'
+		url = 'https://api.modrinth.com/maven'
+		content {
+			includeGroup 'maven.modrinth'
+		}
+	}
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"tntsoundmute" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+sourceSets {
+	main {
+		resources.srcDirs = ["${rootDir}/shared/main/resources", "src/main/resources"]
+	}
+	client {
+		java.srcDirs = ["${rootDir}/shared/client/java", "${rootDir}/overlays/${overlay}/client/java", "src/client/java"]
+		resources.srcDirs = ["${rootDir}/shared/client/resources", "src/client/resources"]
+	}
+}
+
+dependencies {
+	// 26.x 已去混淆，无需 mappings
+	minecraft "com.mojang:minecraft:${minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${loader_version}"
+	implementation "maven.modrinth:malilib:${malilib_version}"
+}
+
+def modVersion = project.version.toString()
+def mcRange = project.minecraft_range.toString()
+def malilibRange = project.malilib_range.toString()
+def javaRange = project.java_range.toString()
+
+processResources {
+	inputs.property "version", modVersion
+	inputs.property "minecraft_range", mcRange
+	inputs.property "malilib_range", malilibRange
+	inputs.property "java_range", javaRange
+
+	filesMatching("fabric.mod.json") {
+		expand "version": modVersion,
+				"minecraft_range": mcRange,
+				"malilib_range": malilibRange,
+				"java_range": javaRange
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = project.java_version as int
+	it.options.encoding = "UTF-8"
+}
+
+java {
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.toVersion(project.java_version)
+	targetCompatibility = JavaVersion.toVersion(project.java_version)
+}
+
+jar {
+	from("${rootDir}/LICENSE") {
+		rename { "${it}_tnt-sound-mute" }
+	}
+}
