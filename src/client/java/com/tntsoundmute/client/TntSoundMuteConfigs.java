@@ -52,8 +52,12 @@ public class TntSoundMuteConfigs implements IConfigHandler {
 			new ConfigBooleanHotkeyed("muteNoteBlockSound", false, "").apply(TRANSLATION_PREFIX);
 	public static final ConfigBooleanHotkeyed MUTE_PISTON_SOUND =
 			new ConfigBooleanHotkeyed("mutePistonSound", false, "").apply(TRANSLATION_PREFIX);
-	public static final ConfigBooleanHotkeyed MUTE_REDSTONE_MACHINE_SOUND =
-			new ConfigBooleanHotkeyed("muteRedstoneMachineSound", false, "").apply(TRANSLATION_PREFIX);
+	public static final ConfigBooleanHotkeyed MUTE_DROPPER_SOUND =
+			new ConfigBooleanHotkeyed("muteDropperSound", false, "").apply(TRANSLATION_PREFIX);
+	public static final ConfigBooleanHotkeyed MUTE_DISPENSER_SOUND =
+			new ConfigBooleanHotkeyed("muteDispenserSound", false, "").apply(TRANSLATION_PREFIX);
+	public static final ConfigBooleanHotkeyed MUTE_CRAFTER_SOUND =
+			new ConfigBooleanHotkeyed("muteCrafterSound", false, "").apply(TRANSLATION_PREFIX);
 	public static final ConfigBooleanHotkeyed MUTE_MINECART_SOUND =
 			new ConfigBooleanHotkeyed("muteMinecartSound", false, "").apply(TRANSLATION_PREFIX);
 
@@ -75,7 +79,9 @@ public class TntSoundMuteConfigs implements IConfigHandler {
 			MUTE_TNT_PRIME_SOUND,
 			MUTE_NOTE_BLOCK_SOUND,
 			MUTE_PISTON_SOUND,
-			MUTE_REDSTONE_MACHINE_SOUND,
+			MUTE_DROPPER_SOUND,
+			MUTE_DISPENSER_SOUND,
+			MUTE_CRAFTER_SOUND,
 			MUTE_MINECART_SOUND,
 			SHOW_TOGGLE_HINTS
 	);
@@ -104,9 +110,27 @@ public class TntSoundMuteConfigs implements IConfigHandler {
 		JsonObject obj = root.getAsJsonObject();
 		if (obj.has(OPTIONS_KEY) && obj.get(OPTIONS_KEY).isJsonObject()) {
 			ConfigUtils.readConfigBase(obj, OPTIONS_KEY, CONFIG_OPTIONS);
+			migrateLegacyRedstoneMachine(obj.getAsJsonObject(OPTIONS_KEY));
 		} else {
 			// 兼容 1.2.x 旧版配置格式（顶层直接是布尔值）
 			migrateOldFormat(obj);
+		}
+	}
+
+	/** 1.5.0 只有一个“屏蔽红石机器声音”开关，1.6.0 拆成投掷器 / 发射器 / 合成器三个；旧开关开启时迁移为三个都开启。 */
+	private static void migrateLegacyRedstoneMachine(JsonObject options) {
+		JsonElement legacy = options.get("muteRedstoneMachineSound");
+		if (legacy == null || !legacy.isJsonObject()) {
+			return;
+		}
+		if (options.has("muteDropperSound") || options.has("muteDispenserSound") || options.has("muteCrafterSound")) {
+			return;
+		}
+		JsonElement enabled = legacy.getAsJsonObject().get("enabled");
+		if (enabled != null && enabled.isJsonPrimitive() && enabled.getAsJsonPrimitive().isBoolean() && enabled.getAsBoolean()) {
+			MUTE_DROPPER_SOUND.setBooleanValue(true);
+			MUTE_DISPENSER_SOUND.setBooleanValue(true);
+			MUTE_CRAFTER_SOUND.setBooleanValue(true);
 		}
 	}
 

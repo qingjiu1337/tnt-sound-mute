@@ -50,9 +50,17 @@
   "tntsoundmute.config.prettyName.mutePistonSound": "屏蔽活塞声音",
   "tntsoundmute.config.comment.mutePistonSound": "屏蔽活塞伸出和收回的声音。",
 
-  "tntsoundmute.config.name.muteRedstoneMachineSound": "屏蔽红石机器声音",
-  "tntsoundmute.config.prettyName.muteRedstoneMachineSound": "屏蔽红石机器声音",
-  "tntsoundmute.config.comment.muteRedstoneMachineSound": "屏蔽投掷器、发射器（发射 / 失败 / 发射投掷物）和合成器（合成 / 合成失败）的声音。",
+  "tntsoundmute.config.name.muteDropperSound": "屏蔽投掷器声音",
+  "tntsoundmute.config.prettyName.muteDropperSound": "屏蔽投掷器声音",
+  "tntsoundmute.config.comment.muteDropperSound": "屏蔽投掷器投掷物品以及空投掷（没有物品可投）时的声音。",
+
+  "tntsoundmute.config.name.muteDispenserSound": "屏蔽发射器声音",
+  "tntsoundmute.config.prettyName.muteDispenserSound": "屏蔽发射器声音",
+  "tntsoundmute.config.comment.muteDispenserSound": "屏蔽发射器发射物品、发射失败和发射投掷物（TNT、火焰弹等）时的声音。",
+
+  "tntsoundmute.config.name.muteCrafterSound": "屏蔽合成器声音",
+  "tntsoundmute.config.prettyName.muteCrafterSound": "屏蔽合成器声音",
+  "tntsoundmute.config.comment.muteCrafterSound": "屏蔽合成器合成成功和合成失败时的声音。",
 
   "tntsoundmute.config.name.muteMinecartSound": "屏蔽矿车声音",
   "tntsoundmute.config.prettyName.muteMinecartSound": "屏蔽矿车声音",

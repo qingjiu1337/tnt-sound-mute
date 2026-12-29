@@ -50,9 +50,17 @@
   "tntsoundmute.config.prettyName.mutePistonSound": "Mute Piston Sounds",
   "tntsoundmute.config.comment.mutePistonSound": "Mutes piston extend and retract sounds.",
 
-  "tntsoundmute.config.name.muteRedstoneMachineSound": "Mute Redstone Machine Sounds",
-  "tntsoundmute.config.prettyName.muteRedstoneMachineSound": "Mute Redstone Machine Sounds",
-  "tntsoundmute.config.comment.muteRedstoneMachineSound": "Mutes droppers, dispensers (dispense / fail / launch) and crafters (craft / fail).",
+  "tntsoundmute.config.name.muteDropperSound": "Mute Dropper Sounds",
+  "tntsoundmute.config.prettyName.muteDropperSound": "Mute Dropper Sounds",
+  "tntsoundmute.config.comment.muteDropperSound": "Mutes droppers when they drop items or fail (nothing to drop).",
+
+  "tntsoundmute.config.name.muteDispenserSound": "Mute Dispenser Sounds",
+  "tntsoundmute.config.prettyName.muteDispenserSound": "Mute Dispenser Sounds",
+  "tntsoundmute.config.comment.muteDispenserSound": "Mutes dispensers when they dispense items, fail, or launch projectiles (TNT, fire charges, etc.).",
+
+  "tntsoundmute.config.name.muteCrafterSound": "Mute Crafter Sounds",
+  "tntsoundmute.config.prettyName.muteCrafterSound": "Mute Crafter Sounds",
+  "tntsoundmute.config.comment.muteCrafterSound": "Mutes crafters when crafting succeeds or fails.",
 
   "tntsoundmute.config.name.muteMinecartSound": "Mute Minecart Sounds",
   "tntsoundmute.config.prettyName.muteMinecartSound": "Mute Minecart Sounds",
