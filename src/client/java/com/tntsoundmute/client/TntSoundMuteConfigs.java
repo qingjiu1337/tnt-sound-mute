@@ -52,6 +52,8 @@ public class TntSoundMuteConfigs implements IConfigHandler {
 			new ConfigBooleanHotkeyed("muteNoteBlockSound", false, "").apply(TRANSLATION_PREFIX);
 	public static final ConfigBooleanHotkeyed MUTE_PISTON_SOUND =
 			new ConfigBooleanHotkeyed("mutePistonSound", false, "").apply(TRANSLATION_PREFIX);
+	public static final ConfigBooleanHotkeyed MUTE_REDSTONE_MACHINE_SOUND =
+			new ConfigBooleanHotkeyed("muteRedstoneMachineSound", false, "").apply(TRANSLATION_PREFIX);
 	public static final ConfigBooleanHotkeyed MUTE_MINECART_SOUND =
 			new ConfigBooleanHotkeyed("muteMinecartSound", false, "").apply(TRANSLATION_PREFIX);
 
@@ -73,6 +75,7 @@ public class TntSoundMuteConfigs implements IConfigHandler {
 			MUTE_TNT_PRIME_SOUND,
 			MUTE_NOTE_BLOCK_SOUND,
 			MUTE_PISTON_SOUND,
+			MUTE_REDSTONE_MACHINE_SOUND,
 			MUTE_MINECART_SOUND,
 			SHOW_TOGGLE_HINTS
 	);

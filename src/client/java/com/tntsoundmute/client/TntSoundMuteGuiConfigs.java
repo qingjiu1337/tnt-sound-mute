@@ -33,6 +33,7 @@ public class TntSoundMuteGuiConfigs extends GuiConfigsBase {
 				.add(new ConfigOptionWrapper(TntSoundMuteConfigs.MUTE_TNT_PRIME_SOUND))
 				.add(new ConfigOptionWrapper(TntSoundMuteConfigs.MUTE_NOTE_BLOCK_SOUND))
 				.add(new ConfigOptionWrapper(TntSoundMuteConfigs.MUTE_PISTON_SOUND))
+				.add(new ConfigOptionWrapper(TntSoundMuteConfigs.MUTE_REDSTONE_MACHINE_SOUND))
 				.add(new ConfigOptionWrapper(TntSoundMuteConfigs.MUTE_MINECART_SOUND))
 				.add(new ConfigOptionWrapper(StringUtils.translate("tntsoundmute.category.general")))
 				.add(new ConfigOptionWrapper(TntSoundMuteConfigs.SHOW_TOGGLE_HINTS))

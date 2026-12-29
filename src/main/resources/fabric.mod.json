@@ -3,7 +3,7 @@
 	"id": "tntsoundmute",
 	"version": "${version}",
 	"name": "TNT Sound Mute",
-	"description": "Client-side mod that mutes TNT explosion sounds, with separate toggles for creeper / bed / respawn anchor / end crystal / wither / other explosions, note blocks, pistons and minecarts. Options live in MaLiLib's shared config screen (same list as Tweakeroo / Litematica); press X + C to open this mod's page directly.",
+	"description": "Client-side mod that mutes TNT explosion sounds, with separate toggles for creeper / bed / respawn anchor / end crystal / wither / other explosions, note blocks, pistons, redstone machines (dropper / dispenser / crafter) and minecarts. Options live in MaLiLib's shared config screen (same list as Tweakeroo / Litematica); press X + C to open this mod's page directly.",
 	"authors": [
 		"qingjiu1337"
 	],

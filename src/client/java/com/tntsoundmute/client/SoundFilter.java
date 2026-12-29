@@ -13,6 +13,8 @@ public final class SoundFilter {
 	private static final String NOTE_BLOCK_PREFIX = "block.note_block.";
 	private static final String PISTON_EXTEND_PATH = "block.piston.extend";
 	private static final String PISTON_CONTRACT_PATH = "block.piston.contract";
+	private static final String DISPENSER_PREFIX = "block.dispenser.";
+	private static final String CRAFTER_PREFIX = "block.crafter.";
 	private static final String MINECART_PREFIX = "entity.minecart.";
 
 	private SoundFilter() {
@@ -30,6 +32,9 @@ public final class SoundFilter {
 		}
 		if (PISTON_EXTEND_PATH.equals(path) || PISTON_CONTRACT_PATH.equals(path)) {
 			return TntSoundMuteConfigs.MUTE_PISTON_SOUND.getBooleanValue();
+		}
+		if (path.startsWith(DISPENSER_PREFIX) || path.startsWith(CRAFTER_PREFIX)) {
+			return TntSoundMuteConfigs.MUTE_REDSTONE_MACHINE_SOUND.getBooleanValue();
 		}
 		if (path.startsWith(MINECART_PREFIX)) {
 			return TntSoundMuteConfigs.MUTE_MINECART_SOUND.getBooleanValue();
