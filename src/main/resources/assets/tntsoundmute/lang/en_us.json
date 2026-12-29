@@ -2,19 +2,63 @@
   "tntsoundmute.gui.title.configs": "TNT Sound Mute Config",
   "tntsoundmute.hotkeys.category": "TNT Sound Mute",
 
+  "tntsoundmute.category.explosions": "Explosion Sounds",
+  "tntsoundmute.category.other_sounds": "Other Sounds",
+  "tntsoundmute.category.general": "General",
+
   "tntsoundmute.config.name.muteTntExplosionSound": "Mute TNT Explosion Sound",
   "tntsoundmute.config.prettyName.muteTntExplosionSound": "Mute TNT Explosion Sound",
-  "tntsoundmute.config.comment.muteTntExplosionSound": "Mutes the boom when TNT or TNT minecarts explode. Creepers, beds, respawn anchors, end crystals and withers are not affected.",
+  "tntsoundmute.config.comment.muteTntExplosionSound": "Mutes the boom when TNT or TNT minecarts explode.",
+
+  "tntsoundmute.config.name.muteCreeperExplosionSound": "Mute Creeper Explosion Sound",
+  "tntsoundmute.config.prettyName.muteCreeperExplosionSound": "Mute Creeper Explosion Sound",
+  "tntsoundmute.config.comment.muteCreeperExplosionSound": "Mutes the boom when creepers (including charged creepers) explode.",
+
+  "tntsoundmute.config.name.muteBedExplosionSound": "Mute Bed Explosion Sound",
+  "tntsoundmute.config.prettyName.muteBedExplosionSound": "Mute Bed Explosion Sound",
+  "tntsoundmute.config.comment.muteBedExplosionSound": "Mutes the boom when using a bed in the Nether or the End.",
+
+  "tntsoundmute.config.name.muteRespawnAnchorExplosionSound": "Mute Respawn Anchor Explosion Sound",
+  "tntsoundmute.config.prettyName.muteRespawnAnchorExplosionSound": "Mute Respawn Anchor Explosion Sound",
+  "tntsoundmute.config.comment.muteRespawnAnchorExplosionSound": "Mutes the boom when using a respawn anchor in the Overworld.",
+
+  "tntsoundmute.config.name.muteEndCrystalExplosionSound": "Mute End Crystal Explosion Sound",
+  "tntsoundmute.config.prettyName.muteEndCrystalExplosionSound": "Mute End Crystal Explosion Sound",
+  "tntsoundmute.config.comment.muteEndCrystalExplosionSound": "Mutes the boom when end crystals explode.",
+
+  "tntsoundmute.config.name.muteWitherExplosionSound": "Mute Wither Explosion Sound",
+  "tntsoundmute.config.prettyName.muteWitherExplosionSound": "Mute Wither Explosion Sound",
+  "tntsoundmute.config.comment.muteWitherExplosionSound": "Mutes the boom when a wither spawns and when wither skulls hit.",
+
+  "tntsoundmute.config.name.muteOtherExplosionSound": "Mute Other Explosion Sounds",
+  "tntsoundmute.config.prettyName.muteOtherExplosionSound": "Mute Other Explosion Sounds",
+  "tntsoundmute.config.comment.muteOtherExplosionSound": "Mutes any other explosion sound, such as ghast fireballs or command / modded explosions.",
 
   "tntsoundmute.config.name.muteAllExplosionSounds": "Mute All Explosion Sounds",
   "tntsoundmute.config.prettyName.muteAllExplosionSounds": "Mute All Explosion Sounds",
-  "tntsoundmute.config.comment.muteAllExplosionSounds": "Mutes every explosion sound, including creepers, beds, respawn anchors, end crystals and withers.",
+  "tntsoundmute.config.comment.muteAllExplosionSounds": "Master switch: mutes every explosion sound regardless of the options above.",
 
   "tntsoundmute.config.name.muteTntPrimeSound": "Mute TNT Fuse Sound",
   "tntsoundmute.config.prettyName.muteTntPrimeSound": "Mute TNT Fuse Sound",
-  "tntsoundmute.config.comment.muteTntPrimeSound": "Also mutes the hiss when TNT is ignited (flint and steel, redstone, etc.).",
+  "tntsoundmute.config.comment.muteTntPrimeSound": "Mutes the hiss when TNT is ignited (flint and steel, redstone, etc.).",
+
+  "tntsoundmute.config.name.muteNoteBlockSound": "Mute Note Block Sounds",
+  "tntsoundmute.config.prettyName.muteNoteBlockSound": "Mute Note Block Sounds",
+  "tntsoundmute.config.comment.muteNoteBlockSound": "Mutes all note block notes, including mob head imitate sounds.",
+
+  "tntsoundmute.config.name.mutePistonSound": "Mute Piston Sounds",
+  "tntsoundmute.config.prettyName.mutePistonSound": "Mute Piston Sounds",
+  "tntsoundmute.config.comment.mutePistonSound": "Mutes piston extend and retract sounds.",
+
+  "tntsoundmute.config.name.muteMinecartSound": "Mute Minecart Sounds",
+  "tntsoundmute.config.prettyName.muteMinecartSound": "Mute Minecart Sounds",
+  "tntsoundmute.config.comment.muteMinecartSound": "Mutes minecart rolling and riding sounds. TNT minecart explosions are covered by Mute TNT Explosion Sound.",
 
   "tntsoundmute.config.name.showToggleHints": "Show Toggle Hints",
   "tntsoundmute.config.prettyName.showToggleHints": "Show Toggle Hints",
-  "tntsoundmute.config.comment.showToggleHints": "Shows an ON / OFF message in the action bar when an option is toggled by hotkey."
+  "tntsoundmute.config.comment.showToggleHints": "Shows an ON / OFF message in the action bar when an option is toggled by hotkey.",
+
+  "tntsoundmute.config.name.openConfigGui": "Open Config Screen",
+  "tntsoundmute.config.prettyName.openConfigGui": "Open Config Screen",
+  "tntsoundmute.config.comment.openConfigGui": "Hotkey that opens this config page directly (default X + C)."
 }

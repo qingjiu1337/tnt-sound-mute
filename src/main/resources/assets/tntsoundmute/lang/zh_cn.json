@@ -2,19 +2,63 @@
   "tntsoundmute.gui.title.configs": "TNT Sound Mute 配置界面",
   "tntsoundmute.hotkeys.category": "TNT Sound Mute",
 
+  "tntsoundmute.category.explosions": "爆炸声",
+  "tntsoundmute.category.other_sounds": "其他声音",
+  "tntsoundmute.category.general": "通用",
+
   "tntsoundmute.config.name.muteTntExplosionSound": "屏蔽 TNT 爆炸声",
   "tntsoundmute.config.prettyName.muteTntExplosionSound": "屏蔽 TNT 爆炸声",
-  "tntsoundmute.config.comment.muteTntExplosionSound": "屏蔽 TNT / TNT 矿车爆炸时的爆炸声；苦力怕、床、重生锚、末影水晶、凋灵等其他爆炸不受影响。",
+  "tntsoundmute.config.comment.muteTntExplosionSound": "屏蔽 TNT / TNT 矿车爆炸时的爆炸声。",
+
+  "tntsoundmute.config.name.muteCreeperExplosionSound": "屏蔽苦力怕爆炸声",
+  "tntsoundmute.config.prettyName.muteCreeperExplosionSound": "屏蔽苦力怕爆炸声",
+  "tntsoundmute.config.comment.muteCreeperExplosionSound": "屏蔽苦力怕（含闪电苦力怕）爆炸时的爆炸声。",
+
+  "tntsoundmute.config.name.muteBedExplosionSound": "屏蔽床爆炸声",
+  "tntsoundmute.config.prettyName.muteBedExplosionSound": "屏蔽床爆炸声",
+  "tntsoundmute.config.comment.muteBedExplosionSound": "屏蔽在下界 / 末地使用床时的爆炸声。",
+
+  "tntsoundmute.config.name.muteRespawnAnchorExplosionSound": "屏蔽重生锚爆炸声",
+  "tntsoundmute.config.prettyName.muteRespawnAnchorExplosionSound": "屏蔽重生锚爆炸声",
+  "tntsoundmute.config.comment.muteRespawnAnchorExplosionSound": "屏蔽在主世界使用重生锚时的爆炸声。",
+
+  "tntsoundmute.config.name.muteEndCrystalExplosionSound": "屏蔽末影水晶爆炸声",
+  "tntsoundmute.config.prettyName.muteEndCrystalExplosionSound": "屏蔽末影水晶爆炸声",
+  "tntsoundmute.config.comment.muteEndCrystalExplosionSound": "屏蔽末影水晶爆炸时的爆炸声。",
+
+  "tntsoundmute.config.name.muteWitherExplosionSound": "屏蔽凋灵爆炸声",
+  "tntsoundmute.config.prettyName.muteWitherExplosionSound": "屏蔽凋灵爆炸声",
+  "tntsoundmute.config.comment.muteWitherExplosionSound": "屏蔽凋灵生成时以及凋灵头颅命中的爆炸声。",
+
+  "tntsoundmute.config.name.muteOtherExplosionSound": "屏蔽其他爆炸声",
+  "tntsoundmute.config.prettyName.muteOtherExplosionSound": "屏蔽其他爆炸声",
+  "tntsoundmute.config.comment.muteOtherExplosionSound": "屏蔽其他来源的爆炸声，例如恶魂火球、命令 / 其他模组的自定义爆炸。",
 
   "tntsoundmute.config.name.muteAllExplosionSounds": "屏蔽所有爆炸声",
   "tntsoundmute.config.prettyName.muteAllExplosionSounds": "屏蔽所有爆炸声",
-  "tntsoundmute.config.comment.muteAllExplosionSounds": "屏蔽所有爆炸声，包括苦力怕、床、重生锚、末影水晶、凋灵等；开启后不再区分爆炸来源。",
+  "tntsoundmute.config.comment.muteAllExplosionSounds": "总开关：屏蔽所有爆炸声，不受上面各个分类开关影响。",
 
   "tntsoundmute.config.name.muteTntPrimeSound": "屏蔽 TNT 引信声",
   "tntsoundmute.config.prettyName.muteTntPrimeSound": "屏蔽 TNT 引信声",
-  "tntsoundmute.config.comment.muteTntPrimeSound": "同时屏蔽 TNT 被点燃时的“嘶嘶”声（打火石、红石等点燃方式）。",
+  "tntsoundmute.config.comment.muteTntPrimeSound": "屏蔽 TNT 被点燃时的“嘶嘶”声（打火石、红石等点燃方式）。",
+
+  "tntsoundmute.config.name.muteNoteBlockSound": "屏蔽音符盒声音",
+  "tntsoundmute.config.prettyName.muteNoteBlockSound": "屏蔽音符盒声音",
+  "tntsoundmute.config.comment.muteNoteBlockSound": "屏蔽音符盒的所有音符声（包括生物头颅的模仿声）。",
+
+  "tntsoundmute.config.name.mutePistonSound": "屏蔽活塞声音",
+  "tntsoundmute.config.prettyName.mutePistonSound": "屏蔽活塞声音",
+  "tntsoundmute.config.comment.mutePistonSound": "屏蔽活塞伸出和收回的声音。",
+
+  "tntsoundmute.config.name.muteMinecartSound": "屏蔽矿车声音",
+  "tntsoundmute.config.prettyName.muteMinecartSound": "屏蔽矿车声音",
+  "tntsoundmute.config.comment.muteMinecartSound": "屏蔽矿车的行驶 / 乘坐声音；TNT 矿车爆炸声归“屏蔽 TNT 爆炸声”管。",
 
   "tntsoundmute.config.name.showToggleHints": "显示开关提示",
   "tntsoundmute.config.prettyName.showToggleHints": "显示开关提示",
-  "tntsoundmute.config.comment.showToggleHints": "通过快捷键切换选项时，在物品栏上方显示“开启 / 关闭”的文字提示。"
+  "tntsoundmute.config.comment.showToggleHints": "通过快捷键切换选项时，在物品栏上方显示“开启 / 关闭”的文字提示。",
+
+  "tntsoundmute.config.name.openConfigGui": "打开配置界面",
+  "tntsoundmute.config.prettyName.openConfigGui": "打开配置界面",
+  "tntsoundmute.config.comment.openConfigGui": "直接打开本模组配置页的快捷键（默认 X + C）。"
 }

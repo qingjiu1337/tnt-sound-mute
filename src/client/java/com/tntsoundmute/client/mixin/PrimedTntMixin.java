@@ -1,7 +1,8 @@
 // Copyright (c) 2026 qingjiu1337. MIT License.
 package com.tntsoundmute.client.mixin;
 
-import com.tntsoundmute.client.TntTracker;
+import com.tntsoundmute.client.ExplosionSource;
+import com.tntsoundmute.client.ExplosionTracker;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.world.entity.item.PrimedTnt;
 import org.spongepowered.asm.mixin.Mixin;
@@ -19,7 +20,7 @@ public abstract class PrimedTntMixin {
 	private void tntsoundmute$rememberBeforeLocalDiscard(CallbackInfo ci) {
 		PrimedTnt self = (PrimedTnt) (Object) this;
 		if (self.getFuse() <= 1 && self.level() instanceof ClientLevel level) {
-			TntTracker.remember(level, self.position());
+			ExplosionTracker.rememberEntity(level, self.position(), ExplosionSource.TNT);
 		}
 	}
 }
