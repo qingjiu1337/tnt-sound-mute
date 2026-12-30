@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 注册到 MaLiLib 配置界面注册表里的配置页；
  * 在 Tweakeroo / Litematica 等模组共用的配置界面中，通过右上角的模组下拉列表选择 "TNT Sound Mute" 进入，
- * 也可以按本模组自己的快捷键（默认 X + C）直接打开这一页。
+ * 也可以按本模组自己的快捷键（默认 X + N）直接打开这一页。
  */
 public class TntSoundMuteGuiConfigs extends GuiConfigsBase {
 	public TntSoundMuteGuiConfigs() {

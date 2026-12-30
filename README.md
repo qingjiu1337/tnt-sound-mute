@@ -21,7 +21,7 @@ Minecraft Java Edition · Fabric · 纯客户端 / Client-side mod
 
 ### 界面与快捷键
 
-- 游戏里按 **X + C** 直接打开本模组配置页（可在界面里改键）
+- 游戏里按 **X + N** 直接打开本模组配置页（可在界面里改键）
 - 也可以按 MaLiLib 默认的 **A + C** 打开共用配置界面，再在右上角下拉列表里选 **TNT Sound Mute**
 - 每个选项都能单独绑定快捷键；开启“显示开关提示”时，用快捷键切换会在物品栏上方提示
 - 界面和提示跟随游戏语言（中文 / 英文）
@@ -32,11 +32,11 @@ Minecraft Java Edition · Fabric · 纯客户端 / Client-side mod
 
 | Minecraft 版本 | 使用哪个 jar | MaLiLib 要求 | Java |
 | --- | --- | --- | --- |
-| 1.21.1 – 1.21.5 | `tnt-sound-mute-1.7.0-mc1.21.1-1.21.5.jar` | 0.21.0+ | 21 |
-| 1.21.6 – 1.21.8 | `tnt-sound-mute-1.7.0-mc1.21.6-1.21.8.jar` | 0.25.0+ | 21 |
-| 1.21.9 – 1.21.10 | `tnt-sound-mute-1.7.0-mc1.21.9-1.21.10.jar` | 0.26.0+ | 21 |
-| 1.21.11 | `tnt-sound-mute-1.7.0-mc1.21.11.jar` | 0.27.0+ | 21 |
-| 26.1 – 26.4.1 | `tnt-sound-mute-1.7.0-mc26.1-26.4.1.jar` | 0.28.0+ | 25 |
+| 1.21.1 – 1.21.5 | `tnt-sound-mute-1.7.1-mc1.21.1-1.21.5.jar` | 0.21.0+ | 21 |
+| 1.21.6 – 1.21.8 | `tnt-sound-mute-1.7.1-mc1.21.6-1.21.8.jar` | 0.25.0+ | 21 |
+| 1.21.9 – 1.21.10 | `tnt-sound-mute-1.7.1-mc1.21.9-1.21.10.jar` | 0.26.0+ | 21 |
+| 1.21.11 | `tnt-sound-mute-1.7.1-mc1.21.11.jar` | 0.27.0+ | 21 |
+| 26.1 – 26.4.1 | `tnt-sound-mute-1.7.1-mc26.1-26.4.1.jar` | 0.28.0+ | 25 |
 
 - 1.21.x 需要 Fabric Loader 0.16.0+；26.x 需要 Fabric Loader 0.20.1+
 - 不需要单独安装 Fabric API（MaLiLib 已内置所需模块）
@@ -47,7 +47,7 @@ Minecraft Java Edition · Fabric · 纯客户端 / Client-side mod
 
 1. 安装对应版本的 Fabric Loader 和 Java（见上表）
 2. 安装对应版本的 **MaLiLib**（和 Tweakeroo / Litematica 用的是同一个库）
-3. 把对应区间的 `tnt-sound-mute-1.7.0-*.jar` 放进 `.minecraft/mods/`
+3. 把对应区间的 `tnt-sound-mute-1.7.1-*.jar` 放进 `.minecraft/mods/`
 
 ### 配置
 
@@ -83,7 +83,7 @@ By default only **Mute TNT Explosion Sound** and **Show Toggle Hints** are on; e
 
 ### UI and hotkeys
 
-- Press **X + C** in game to open this mod's config page directly (rebindable in the screen)
+- Press **X + N** in game to open this mod's config page directly (rebindable in the screen)
 - Or press MaLiLib's default **A + C** to open the shared config screen, then pick **TNT Sound Mute** from the dropdown
 - Every option can have its own hotkey; with "Show Toggle Hints" on, toggling shows a message above the hotbar
 - UI follows your game language (English / Chinese)
@@ -94,11 +94,11 @@ By default only **Mute TNT Explosion Sound** and **Show Toggle Hints** are on; e
 
 | Minecraft | Jar to use | MaLiLib | Java |
 | --- | --- | --- | --- |
-| 1.21.1 – 1.21.5 | `tnt-sound-mute-1.7.0-mc1.21.1-1.21.5.jar` | 0.21.0+ | 21 |
-| 1.21.6 – 1.21.8 | `tnt-sound-mute-1.7.0-mc1.21.6-1.21.8.jar` | 0.25.0+ | 21 |
-| 1.21.9 – 1.21.10 | `tnt-sound-mute-1.7.0-mc1.21.9-1.21.10.jar` | 0.26.0+ | 21 |
-| 1.21.11 | `tnt-sound-mute-1.7.0-mc1.21.11.jar` | 0.27.0+ | 21 |
-| 26.1 – 26.4.1 | `tnt-sound-mute-1.7.0-mc26.1-26.4.1.jar` | 0.28.0+ | 25 |
+| 1.21.1 – 1.21.5 | `tnt-sound-mute-1.7.1-mc1.21.1-1.21.5.jar` | 0.21.0+ | 21 |
+| 1.21.6 – 1.21.8 | `tnt-sound-mute-1.7.1-mc1.21.6-1.21.8.jar` | 0.25.0+ | 21 |
+| 1.21.9 – 1.21.10 | `tnt-sound-mute-1.7.1-mc1.21.9-1.21.10.jar` | 0.26.0+ | 21 |
+| 1.21.11 | `tnt-sound-mute-1.7.1-mc1.21.11.jar` | 0.27.0+ | 21 |
+| 26.1 – 26.4.1 | `tnt-sound-mute-1.7.1-mc26.1-26.4.1.jar` | 0.28.0+ | 25 |
 
 - Fabric Loader 0.16.0+ for 1.21.x, 0.20.1+ for 26.x
 - Fabric API is not required separately (MaLiLib bundles the modules it needs)
@@ -109,7 +109,7 @@ By default only **Mute TNT Explosion Sound** and **Show Toggle Hints** are on; e
 
 1. Install Fabric Loader and Java for your Minecraft version (see the table)
 2. Install **MaLiLib** for your Minecraft version (same library Tweakeroo / Litematica use)
-3. Drop the matching `tnt-sound-mute-1.7.0-*.jar` into `.minecraft/mods/`
+3. Drop the matching `tnt-sound-mute-1.7.1-*.jar` into `.minecraft/mods/`
 
 ### Config
 

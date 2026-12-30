@@ -3,7 +3,7 @@
 	"id": "tntsoundmute",
 	"version": "${version}",
 	"name": "TNT Sound Mute",
-	"description": "Client-side sound control mod: mute TNT and other explosion categories, note blocks, pistons, droppers, dispensers, crafters and minecarts separately. Options live in MaLiLib's shared config screen; press X + C to open this mod's page directly.",
+	"description": "Client-side sound control mod: mute TNT and other explosion categories, note blocks, pistons, droppers, dispensers, crafters and minecarts separately. Options live in MaLiLib's shared config screen; press X + N to open this mod's page directly.",
 	"authors": [
 		"qingjiu1337"
 	],

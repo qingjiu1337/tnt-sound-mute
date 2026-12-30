@@ -72,5 +72,5 @@
 
   "tntsoundmute.config.name.openConfigGui": "Open Config Screen",
   "tntsoundmute.config.prettyName.openConfigGui": "Open Config Screen",
-  "tntsoundmute.config.comment.openConfigGui": "Hotkey that opens this config page directly (default X + C)."
+  "tntsoundmute.config.comment.openConfigGui": "Hotkey that opens this config page directly (default X + N)."
 }

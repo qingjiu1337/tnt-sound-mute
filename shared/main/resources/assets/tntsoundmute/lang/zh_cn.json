@@ -72,5 +72,5 @@
 
   "tntsoundmute.config.name.openConfigGui": "打开配置界面",
   "tntsoundmute.config.prettyName.openConfigGui": "打开配置界面",
-  "tntsoundmute.config.comment.openConfigGui": "直接打开本模组配置页的快捷键（默认 X + C）。"
+  "tntsoundmute.config.comment.openConfigGui": "直接打开本模组配置页的快捷键（默认 X + N）。"
 }

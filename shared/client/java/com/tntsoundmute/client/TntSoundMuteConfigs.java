@@ -67,8 +67,13 @@ public class TntSoundMuteConfigs implements IConfigHandler {
 	// 通用
 	public static final ConfigBooleanHotkeyed SHOW_TOGGLE_HINTS =
 			new ConfigBooleanHotkeyed("showToggleHints", true, "").apply(TRANSLATION_PREFIX);
+	/** 打开配置界面的默认快捷键：X + N（1.4.0 – 1.7.0 曾误设为 X + C，读取旧配置时会自动改回）。 */
+	private static final String OPEN_CONFIG_GUI_DEFAULT = "X,N";
+	/** 旧版本误用的默认值，只用于识别并迁移旧配置。 */
+	private static final String OLD_OPEN_CONFIG_GUI_DEFAULT = "X,C";
+
 	public static final ConfigHotkey OPEN_CONFIG_GUI =
-			new ConfigHotkey("openConfigGui", "X,C").apply(TRANSLATION_PREFIX);
+			new ConfigHotkey("openConfigGui", OPEN_CONFIG_GUI_DEFAULT).apply(TRANSLATION_PREFIX);
 
 	public static final ImmutableList<ConfigBooleanHotkeyed> OPTIONS = ImmutableList.of(
 			MUTE_TNT_EXPLOSION_SOUND,
@@ -124,6 +129,27 @@ public class TntSoundMuteConfigs implements IConfigHandler {
 			// 兼容 1.2.x 旧版配置格式（顶层直接是布尔值）
 			migrateOldFormat(obj);
 		}
+		if (migrateOpenConfigHotkey()) {
+			saveToFile();
+		}
+	}
+
+	/**
+	 * 1.4.0 – 1.7.0 把“打开配置界面”的默认快捷键写成了 X + C，但本意一直是 X + N。
+	 * 旧配置里存的如果正好是这组旧默认键，就自动改成 X + N 并立刻写回文件；
+	 * 玩家自己改过的其他按键不受影响。
+	 */
+	private static boolean migrateOpenConfigHotkey() {
+		String current = OPEN_CONFIG_GUI.getStringValue();
+		if (current == null) {
+			return false;
+		}
+		String normalized = current.replace(" ", "").toUpperCase(java.util.Locale.ROOT);
+		if (OLD_OPEN_CONFIG_GUI_DEFAULT.equals(normalized)) {
+			OPEN_CONFIG_GUI.setValueFromString(OPEN_CONFIG_GUI_DEFAULT);
+			return true;
+		}
+		return false;
 	}
 
 	/** 1.5.0 只有一个“屏蔽红石机器声音”开关，1.6.0 拆成投掷器 / 发射器 / 合成器三个；旧开关开启时迁移为三个都开启。 */
